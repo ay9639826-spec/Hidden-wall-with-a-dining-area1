@@ -1,0 +1,32 @@
+
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#f8f6f1;color:#4A2C00}
+.header,.footer{background:#d8b553;padding:20px;text-align:center}
+.card{max-width:800px;margin:30px auto;background:white;padding:25px;border-radius:18px;box-shadow:0 4px 15px rgba(0,0,0,.1)}
+input{width:100%;padding:12px;margin:8px 0;border:1px solid #ccc;border-radius:8px}
+.btn{display:inline-block;background:#d8b553;color:#4A2C00;text-decoration:none;padding:12px 24px;border-radius:10px;font-weight:bold}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:15px;padding:20px}
+.gallery img{width:100%;border-radius:12px;transition:.3s}
+.gallery img:hover{transform:scale(1.03)}
+.center{text-align:center}
+
+.social-bar{
+position:fixed;bottom:20px;right:20px;display:flex;gap:10px;z-index:9999}
+.social-icon{
+width:45px;height:45px;border-radius:50%;display:flex;align-items:center;
+justify-content:center;background:#d8b553;color:#4A2C00;text-decoration:none;
+font-weight:bold;transition:.3s;box-shadow:0 4px 10px rgba(0,0,0,.2)}
+.social-icon:hover{transform:translateY(-4px) scale(1.08)}
+.gallery img{cursor:pointer;border:3px solid transparent}
+.gallery img.selected{border:3px solid #1e90ff;box-shadow:0 0 12px rgba(30,144,255,.6)}
+
+header,.top-bar,.navbar,nav{
+position:sticky;
+top:0;
+z-index:10000;
+}
+.social-icon i{font-size:22px}
+
+textarea{width:100%;padding:12px;margin:8px 0;border:1px solid #ccc;border-radius:8px;resize:vertical;min-height:140px;font-family:Arial,sans-serif}
+.header{position:sticky;top:0;z-index:10000}
+.card{max-width:1000px}
